@@ -1,12 +1,13 @@
 {
     "resource": "acn_phone",
-    "version": "2.0.2",
+    "version": "2.1.0",
     "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Fixed swipe latency and stuck click-drag on home screen, Today View, App Library, and navigation gestures using rAF coalescing, pointerId locking, GPU translate3d, and scale-aware thresholds.",
-        "Eliminated main-thread stalls during swipes by pausing DOM screen capture/prop mirroring while dragging, caching stylesheets, and restricting prop_screen strictly to docked phones.",
-        "Removed DragScroll conflicts on home pages/gestures, disabled hidden touch-cursor listener in CEF, lowered default ScreenMirror capture to 4 fps, and removed expensive blur transitions."
+        "Set French (fr) as the primary default language across notifications, UI, setup wizard, smartwatches, and standalone DUI screens.",
+        "Consolidated all Lua, hardware, UI, and HTML/NUI translations into three single files: locales/fr.lua, locales/en.lua, and locales/es.lua.",
+        "Enabled full French, English, and Spanish language switching with complete missing keys filled in.",
+        "Loaded NUI dictionaries directly from Lua on demand and removed bundled i18n JS files, reducing app.bundle.js by 1.1 MB."
     ]
 }
