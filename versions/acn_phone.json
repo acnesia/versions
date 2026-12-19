@@ -1,13 +1,11 @@
 {
     "resource": "acn_phone",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Set French (fr) as the primary default language across notifications, UI, setup wizard, smartwatches, and standalone DUI screens.",
-        "Consolidated all Lua, hardware, UI, and HTML/NUI translations into three single files: locales/fr.lua, locales/en.lua, and locales/es.lua.",
-        "Enabled full French, English, and Spanish language switching with complete missing keys filled in.",
-        "Loaded NUI dictionaries directly from Lua on demand and removed bundled i18n JS files, reducing app.bundle.js by 1.1 MB."
+        "Disabled automatic first-person zoom by default so the phone stays cleanly in the corner and no longer conflicts with the GTA camera key (V).",
+        "Removed the red rectangular border around the phone overlay and restored normal pointer interaction."
     ]
 }
