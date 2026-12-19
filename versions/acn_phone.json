@@ -1,15 +1,12 @@
 {
     "resource": "acn_phone",
-    "version": "2.0.0",
-    "severity": "important",
+    "version": "2.0.1",
+    "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Added Vinewood Arc & Orbit smartwatches with live wrist DUI screens, sensors, and Strap Studio inside the 3D shop.",
-        "Added AirPods Pro 3 and NOVA Buds 4 Pro wireless earbuds synced for nearby players.",
-        "Added placeable creator tripod with ring light, handheld pod, adjustable magnetic car dash mount, and cabin Car Bluetooth audio.",
-        "Added Case Studio custom phone cases, 7 hanging charms, Apex Tags trackers, sealed box unboxing, and first-person phone view.",
-        "Added TokVine, Tube, VidCut, Stocks, Fitness, Journal, Voice Memos, Translate, Tips, CApps, and the 23-game Arcade Hub.",
-        "Added live toggles and pricing for all new hardware and apps in /conf_acn_phone."
+        "Major performance and startup optimization: cut main NUI bundle size by 44% and removed runtime string decoding overhead.",
+        "Optimized live prop screen DUI, watch/case/earbud/tripod client loops, and cached vehicle tag tracking to eliminate idle SQL queries.",
+        "Wrapped Pack 2 SQL startup migrations safely so resource loading never stalls."
     ]
 }
