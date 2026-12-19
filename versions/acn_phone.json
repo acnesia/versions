@@ -1,12 +1,12 @@
 {
     "resource": "acn_phone",
-    "version": "2.0.1",
+    "version": "2.0.2",
     "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Major performance and startup optimization: cut main NUI bundle size by 44% and removed runtime string decoding overhead.",
-        "Optimized live prop screen DUI, watch/case/earbud/tripod client loops, and cached vehicle tag tracking to eliminate idle SQL queries.",
-        "Wrapped Pack 2 SQL startup migrations safely so resource loading never stalls."
+        "Fixed swipe latency and stuck click-drag on home screen, Today View, App Library, and navigation gestures using rAF coalescing, pointerId locking, GPU translate3d, and scale-aware thresholds.",
+        "Eliminated main-thread stalls during swipes by pausing DOM screen capture/prop mirroring while dragging, caching stylesheets, and restricting prop_screen strictly to docked phones.",
+        "Removed DragScroll conflicts on home pages/gestures, disabled hidden touch-cursor listener in CEF, lowered default ScreenMirror capture to 4 fps, and removed expensive blur transitions."
     ]
 }
