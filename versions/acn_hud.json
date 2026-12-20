@@ -1,11 +1,12 @@
 {
     "resource": "acn_hud",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Initial release of ACN HUD with a clean flat-matte minimalist design.",
-        "Added 3 vehicle speedometer styles, aircraft cockpit instruments (altimeter, horizon, VSI), marine telemetry, and /conf_acn_hud."
+        "Added 5 flat-matte themes (Obsidian, Slate, Titanium, Sage, Daylight) selectable live in /conf_acn_hud.",
+        "Added 6 vitals styles (Bars, Rings, Pills, Squares, Segments, Vertical) and 4 weapon styles (Card, Minimal, Bullets, Badge).",
+        "Added the Horizon speedometer style and 5 one-click presets."
     ]
 }
