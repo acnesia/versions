@@ -1,11 +1,11 @@
 {
     "resource": "acn_hud",
-    "version": "1.7.0",
+    "version": "1.0.0",
     "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Added all status bar styles from 0r-hud-v3: circle, square, hexagon, hexagon-w, zarg, wave-c, wave-h, classic, universal, grt-premium, zarg-m.",
-        "Added all 10 vehicle speedometer styles from 0r-hud-v3: classic_old, time_bomb, grt_one, grt_two, bmg, gmg, globe, semi_circle, hud_v2, race_hud."
+        "Initial release of ACN HUD with a clean flat-matte minimalist design.",
+        "Added 3 vehicle speedometer styles, aircraft cockpit instruments (altimeter, horizon, VSI), marine telemetry, and /conf_acn_hud."
     ]
 }
