@@ -1,13 +1,12 @@
 {
     "resource": "acn_stocks",
-    "version": "3.1.1",
+    "version": "3.1.2",
     "severity": "recommended",
     "minimum_supported": "2.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Fixed candlestick rendering so candles display full continuous bodies instead of 1px dots.",
-        "Added EMA 12 indicator, properly scaled bottom volume bars, and hover OHLC legend.",
-        "Fixed Market Sentiment SVG gauge clipping, price-axis badge spacing, and initial portfolio P/L display.",
-        "Added current position widget, side allocation donut, and fixed French accents across the UI."
+        "Restored strict collapsible category groups in the watchlist sidebar in fixed canonical order.",
+        "Added category asset counts, 24/7 Crypto badge, and SVG chevron toggles.",
+        "Fixed candlestick rendering, bottom volume scaling, Sentiment SVG gauge, and initial portfolio P/L display."
     ]
 }
