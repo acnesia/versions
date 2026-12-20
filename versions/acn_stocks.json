@@ -1,14 +1,13 @@
 {
     "resource": "acn_stocks",
-    "version": "2.1.2",
-    "severity": "critical",
+    "version": "3.0.0",
+    "severity": "important",
     "minimum_supported": "2.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Fixed critical server tick lag (0.3-0.6ms) by replacing per-tick blocking database inserts with an in-memory price history cache.",
-        "Replaced continuous single-item synchronous database inserts with periodic asynchronous batch persistence.",
-        "Added in-memory society balance caching to eliminate database query spam during society stock calculations.",
-        "Instant chart data retrieval directly from memory without loading the MySQL database.",
-        "Integrated automatic remote version checking system (server/version.lua)."
+        "Redesigned trading platform with the new V3 Obsidian Terminal visual theme.",
+        "Hardened server-side validation for buys, sells, limit orders, market hours, and cooldowns.",
+        "Fixed sell SQL deduction order, society dividend routing, and idle client resmon usage.",
+        "Added /conf_acn_stocks command suggestion, maintenance mode, and zero-leak NUI cleanup."
     ]
 }
