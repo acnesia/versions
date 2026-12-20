@@ -1,13 +1,12 @@
 {
     "resource": "acn_stocks",
-    "version": "3.0.0",
-    "severity": "important",
+    "version": "3.1.0",
+    "severity": "recommended",
     "minimum_supported": "2.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Redesigned trading platform with the new V3 Obsidian Terminal visual theme.",
-        "Hardened server-side validation for buys, sells, limit orders, market hours, and cooldowns.",
-        "Fixed sell SQL deduction order, society dividend routing, and idle client resmon usage.",
-        "Added /conf_acn_stocks command suggestion, maintenance mode, and zero-leak NUI cleanup."
+        "Implemented the full 3-column V4 Pro Terminal ULTRA interface in NUI.",
+        "Replaced all emojis with crisp inline SVG vector icons across every screen and toast.",
+        "Added live Market Sentiment SVG gauge, Wallet Allocation donut chart, Ctrl+K search, and quantity presets."
     ]
 }
