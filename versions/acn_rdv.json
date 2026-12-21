@@ -1,0 +1,13 @@
+{
+    "resource": "acn_rdv",
+    "version": "2.0.0",
+    "severity": "recommended",
+    "minimum_supported": "2.0.0",
+    "update_url": "https://portal.cfx.re/",
+    "changelog": [
+        "Complete modern UI redesign for Candidate Portal, HR Dashboard and /conf_acn_rdv admin menu.",
+        "Added interactive 3D Raycast NPC placement with live SQL settings sync.",
+        "Migrated fully to acn_bridge exports and isolated config/locales for Escrow.",
+        "Added automatic remote version checker and zero-leak NUI lifecycle."
+    ]
+}
