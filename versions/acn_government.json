@@ -1,11 +1,11 @@
 {
     "resource": "acn_government",
-    "version": "4.8.0",
+    "version": "4.9.0",
     "severity": "recommended",
     "minimum_supported": "4.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Upgraded in-world government TV DUI resolution to Full HD 1920x1080 for sharper rendering.",
-        "Added ox_target (via acn_bridge) option on placed TV screens to open the official broadcast in a 16:9 fullscreen viewer."
+        "Replaced GTA V's blurry named TV rendertarget with a native 3D DUI panel (DrawSpritePoly, zero external script required) for crisp in-world rendering.",
+        "Kept distance-gated 40m rendering and the ox_target fullscreen 16:9 TV viewer."
     ]
 }
