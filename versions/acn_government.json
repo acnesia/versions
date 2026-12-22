@@ -1,12 +1,13 @@
 {
     "resource": "acn_government",
-    "version": "4.2.0",
+    "version": "4.3.0",
     "severity": "recommended",
     "minimum_supported": "4.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Brand new AAA executive sovereign interface with high-contrast typography and anti-neon design.",
-        "Redesigned Gazette / Official Journal interface with authentic historical newspaper layout.",
-        "Removed chat spam and added standard /conf_acn_government in-game management command."
+        "Upgraded the government portal UI with sharper typography, avatars, budget cashflow bar, and tax rate meters.",
+        "Finished full editorial styling for all Journal Officiel tabs (laws, elections, petitions).",
+        "Redesigned the in-world broadcast TV screen with larger readable headlines, color-coded tags, and live date/clock.",
+        "Fixed sidebar close-button clipping at 900p and balanced the World Creator card grid."
     ]
 }
