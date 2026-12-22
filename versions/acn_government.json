@@ -1,13 +1,12 @@
 {
     "resource": "acn_government",
-    "version": "4.3.0",
+    "version": "4.4.0",
     "severity": "recommended",
     "minimum_supported": "4.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Upgraded the government portal UI with sharper typography, avatars, budget cashflow bar, and tax rate meters.",
-        "Finished full editorial styling for all Journal Officiel tabs (laws, elections, petitions).",
-        "Redesigned the in-world broadcast TV screen with larger readable headlines, color-coded tags, and live date/clock.",
-        "Fixed sidebar close-button clipping at 900p and balanced the World Creator card grid."
+        "Replaced the flat newspaper view with an interactive 3D broadsheet where you can click-hold and swipe to turn pages smoothly.",
+        "Added realistic spine shadow, stacked paper edges, dynamic drag lighting, corner-peel hints, and arrow-key navigation across 8 pages.",
+        "Added a quick-jump bottom bar (Front Page, Laws, Elections, Petitions) and a floating close button on every spread."
     ]
 }
