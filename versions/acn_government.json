@@ -1,11 +1,11 @@
 {
     "resource": "acn_government",
-    "version": "4.6.0",
+    "version": "4.7.0",
     "severity": "recommended",
     "minimum_supported": "4.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Split the interface into 4 distinct menus: bright Citizen Portal (top nav), dedicated Voting Booth & Petition Desk, dark Admin/Studio 3D Console, and the 3D curved-paper Journal Officiel.",
-        "Fixed petition list card layout so titles, descriptions, and signature counts stay wide and readable above the action buttons."
+        "Fixed the second-placement lock bug in World Creator and added full mouse controls (left-click to place, wheel to rotate, right-click to cancel) plus a 3D ground marker.",
+        "Redesigned Studio Monde 3D with a 5-KPI bar, live search, category filter tabs, and collapsible placed-point groups (Votes, Petitions, Newspapers, TV Screens)."
     ]
 }
