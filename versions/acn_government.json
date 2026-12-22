@@ -1,12 +1,11 @@
 {
     "resource": "acn_government",
-    "version": "4.4.0",
+    "version": "4.5.0",
     "severity": "recommended",
     "minimum_supported": "4.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Replaced the flat newspaper view with an interactive 3D broadsheet where you can click-hold and swipe to turn pages smoothly.",
-        "Added realistic spine shadow, stacked paper edges, dynamic drag lighting, corner-peel hints, and arrow-key navigation across 8 pages.",
-        "Added a quick-jump bottom bar (Front Page, Laws, Elections, Petitions) and a floating close button on every spread."
+        "Upgraded the Journal Officiel to flexible 12-strip curved paper physics with dynamic bending, corner tilt, swipe-speed flutter, and spring-damper settle.",
+        "Added per-strip directional lighting and a sliding cast shadow underneath the turning page."
     ]
 }
