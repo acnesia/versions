@@ -1,11 +1,11 @@
 {
     "resource": "acn_government",
-    "version": "4.9.0",
+    "version": "4.10.0",
     "severity": "recommended",
     "minimum_supported": "4.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Replaced GTA V's blurry named TV rendertarget with a native 3D DUI panel (DrawSpritePoly, zero external script required) for crisp in-world rendering.",
-        "Kept distance-gated 40m rendering and the ox_target fullscreen 16:9 TV viewer."
+        "Added automatic VAT exports and Config.AutoVat settings for optional es_extended server-wide purchase hooking (included/added modes, whitelist/blacklist, ignored reasons, debug logs).",
+        "Added batched in-memory VAT treasury flushing and a ready-to-use docs.md integration guide for es_extended."
     ]
 }
