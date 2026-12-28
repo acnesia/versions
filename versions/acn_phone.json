@@ -1,11 +1,11 @@
 {
     "resource": "acn_phone",
-    "version": "3.0.1",
+    "version": "3.0.2",
     "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "I restored the tracker arrow in the inventory, shop and game and added a BlueStudio Tag engraving on the back.",
-        "I updated the shop branding. Upgrades from 2.x still require the new item IDs and SDK."
+        "I fixed a database issue that prevented radio settings and music libraries from being saved on some servers.",
+        "The BlueStudio tracker includes its original arrow and new engraving. Upgrades from 2.x require the new item IDs and SDK."
     ]
 }
