@@ -1,11 +1,11 @@
 {
     "resource": "acn_phone",
-    "version": "3.0.0",
+    "version": "3.0.1",
     "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "I removed the old markings from the camera grip, tripod, tracker and dashboard mount in-game and in the shop.",
-        "I updated the phone branding to BlueStudio. Migrate existing item IDs and external SDK integrations before upgrading."
+        "I restored the tracker arrow in the inventory, shop and game and added a BlueStudio Tag engraving on the back.",
+        "I updated the shop branding. Upgrades from 2.x still require the new item IDs and SDK."
     ]
 }
