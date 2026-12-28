@@ -1,11 +1,12 @@
 {
-    "resource": "acn_phone",
-    "version": "3.0.2",
-    "severity": "recommended",
-    "minimum_supported": "1.0.0",
-    "update_url": "https://portal.cfx.re/",
-    "changelog": [
-        "I fixed a database issue that prevented radio settings and music libraries from being saved on some servers.",
-        "The BlueStudio tracker includes its original arrow and new engraving. Upgrades from 2.x require the new item IDs and SDK."
-    ]
+  "resource": "acn_phone",
+  "version": "3.1.0",
+  "severity": "recommended",
+  "minimum_supported": "1.0.0",
+  "update_url": "https://portal.cfx.re/",
+  "changelog": [
+    "The dashboard now shows the active inventory, image source and target. The scanner distinguishes accessories from phones.",
+    "Included icons for all 40 items. Fixed inventory handoffs, repairs and marketplace checks.",
+    "Media uploads now request a server-issued URL. Keep provider credentials on the server."
+  ]
 }

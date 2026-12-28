@@ -3,9 +3,10 @@
   "severity": "recommended",
   "minimum_supported": "2.0.0",
   "update_url": "https://portal.cfx.re/",
-  "version": "2.19.0",
+  "version": "2.20.0",
   "changelog": [
-    "Added AccumulateInvoice and GetBillingSystem server exports, plus positional argument support for CreateInvoice.",
-    "Added client IsOnDuty, client/server IsRestrained, server GetOnlinePolicePlayers, IssueCitation, and GetDispatchSystem exports."
+    "Added inventory, image and target status for connected resources. Fixed phone outlets and target cleanup.",
+    "Capacity checks now respect metadata. Failed image writes are reported.",
+    "Admin access now uses server groups and ACE grants. Check moderator permissions before upgrading."
   ]
 }
