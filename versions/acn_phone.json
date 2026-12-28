@@ -1,10 +1,11 @@
 {
     "resource": "acn_phone",
-    "version": "2.1.2",
+    "version": "3.0.0",
     "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Fixed a Lua loading error in the French, English, and Spanish locale files (attempt to call a table value 'i18n')."
+        "I removed the old markings from the camera grip, tripod, tracker and dashboard mount in-game and in the shop.",
+        "I updated the phone branding to BlueStudio. Migrate existing item IDs and external SDK integrations before upgrading."
     ]
 }
