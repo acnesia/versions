@@ -1,11 +1,10 @@
 {
     "resource": "acn_phone",
-    "version": "2.1.1",
+    "version": "2.1.2",
     "severity": "recommended",
     "minimum_supported": "1.0.0",
     "update_url": "https://portal.cfx.re/",
     "changelog": [
-        "Disabled automatic first-person zoom by default so the phone stays cleanly in the corner and no longer conflicts with the GTA camera key (V).",
-        "Removed the red rectangular border around the phone overlay and restored normal pointer interaction."
+        "Fixed a Lua loading error in the French, English, and Spanish locale files (attempt to call a table value 'i18n')."
     ]
 }
